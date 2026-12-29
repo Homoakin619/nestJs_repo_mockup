@@ -7,7 +7,9 @@
 .idea/**/workspace.xml
 .idea/**/tasks.xml
 .idea/dictionaries
+
 dist/
+*migration.ts
 # Sensitive or high-churn files:
 .idea/**/dataSources/
 .idea/**/dataSources.ids
@@ -32,7 +34,6 @@ cmake-build-debug/
 
 ## Plugin-specific files:
 
-.vscode/
 
 # IntelliJ
 out/
@@ -390,6 +391,6 @@ Temporary Items
 =======
 # Local
 dist
-/.env
 /.env.*.local
 *._local.ts
+config.bat
