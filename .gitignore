@@ -34,7 +34,6 @@ cmake-build-debug/
 
 ## Plugin-specific files:
 
-.vscode/
 
 # IntelliJ
 out/
@@ -392,6 +391,6 @@ Temporary Items
 =======
 # Local
 dist
-/.env
 /.env.*.local
 *._local.ts
+config.bat
